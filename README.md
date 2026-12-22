@@ -1,4 +1,4 @@
-# 읽고 해본 것들
+# guna dev-log
 
 [Hugo](https://gohugo.io)와 [PaperMod](https://github.com/adityatelange/hugo-PaperMod)로 만든 학습 기록 블로그.
 

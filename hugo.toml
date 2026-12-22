@@ -1,6 +1,6 @@
 # 실제 주소는 배포할 때 GitHub Actions가 넣는다 (.github/workflows/deploy.yml)
 baseURL = "https://example.github.io/"
-title = "읽고 해본 것들"
+title = "guna dev-log"
 theme = "PaperMod"
 locale = "ko-KR"
 defaultContentLanguage = "ko"
@@ -34,7 +34,7 @@ ShowRssButtonInSectionTermList = true
 ShowAllPagesInArchive = true
 
 [params.homeInfoParams]
-Title = "읽고 해본 것들"
+Title = "guna dev-log"
 Content = "논문과 IT 뉴스를 읽고, 예측하고, 코드를 바꿔 돌려본 기록입니다. 알게 된 것만큼 막힌 부분도 남깁니다."
 
 [[menus.main]]

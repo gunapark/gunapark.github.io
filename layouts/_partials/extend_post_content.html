@@ -1,0 +1,11 @@
+{{- /* 글 끝 글쓴이 소개. 소개·검색 같은 페이지에는 넣지 않는다. */ -}}
+{{- if eq .Section "posts" }}
+<aside class="author-card" aria-label="글쓴이">
+    {{ partial "profile_image.html" (dict "size" 56) }}
+    <div>
+        <strong>{{ site.Params.profile.name }}</strong>
+        <p class="profile-bio">{{ site.Params.profile.bio }}</p>
+    </div>
+    <a class="author-link" href="{{ "about/" | relURL }}">소개 보기</a>
+</aside>
+{{- end }}

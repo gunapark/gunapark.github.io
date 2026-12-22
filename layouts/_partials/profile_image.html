@@ -1,0 +1,6 @@
+{{- /* 동그란 프로필 사진. 고해상도 화면을 위해 두 배 크기로 줄여 쓴다. dict "size" 픽셀 */ -}}
+{{- $size := .size -}}
+{{- with resources.Get site.Params.profile.image -}}
+{{- $img := .Fill (printf "%dx%d webp q85" (mul $size 2) (mul $size 2)) -}}
+<img class="profile-image" src="{{ $img.RelPermalink }}" alt="{{ site.Params.profile.name }} 프로필 사진" width="{{ $size }}" height="{{ $size }}">
+{{- end -}}

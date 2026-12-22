@@ -31,11 +31,39 @@ ShowToc = true
 ShowPostNavLinks = true
 ShowCodeCopyButtons = true
 ShowRssButtonInSectionTermList = true
-ShowAllPagesInArchive = true
+mainSections = ["posts"] # 첫 화면과 모아보기에는 글만 보인다
+
+[params.assets]
+favicon = "favicon.svg"
+theme_color = "#0f766e"
+
+# 첫 화면과 글 끝에 보이는 프로필
+[params.profile]
+name = "guna"
+bio = "AI 서비스 개발자임니당"
+image = "images/profile.jpg" # assets/ 아래 경로
 
 [params.homeInfoParams]
-Title = "guna dev-log"
-Content = "논문과 IT 뉴스를 읽고, 예측하고, 코드를 바꿔 돌려본 기록입니다. 알게 된 것만큼 막힌 부분도 남깁니다."
+Title = "guna"
+Content = "논문과 기술 글을 읽고, 결과를 예측하고, 코드를 바꿔 돌려보며 알게 된 것과 막힌 것을 남깁니다."
+
+[[params.homeInfoParams.buttons]]
+name = "글 보기"
+url = "/posts/"
+
+[[params.homeInfoParams.buttons]]
+name = "소개"
+url = "/about/"
+
+[[params.socialIcons]]
+name = "github"
+title = "GitHub"
+url = "https://github.com/gunapark"
+
+[[params.socialIcons]]
+name = "rss"
+title = "RSS"
+url = "/index.xml"
 
 [[menus.main]]
 name = "글"
@@ -56,3 +84,8 @@ weight = 30
 name = "검색"
 url = "/search/"
 weight = 40
+
+[[menus.main]]
+name = "소개"
+url = "/about/"
+weight = 50

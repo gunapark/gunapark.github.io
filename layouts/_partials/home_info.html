@@ -1,0 +1,22 @@
+{{- /* 첫 화면 소개. PaperMod의 home_info.html에 프로필과 버튼을 더했다. */ -}}
+{{- with site.Params.homeInfoParams }}
+<article class="first-entry home-info">
+    <div class="home-profile">
+        {{ partial "profile_image.html" (dict "size" 96) }}
+        <header class="entry-header">
+            <h1>{{ .Title | markdownify }}</h1>
+            <p class="profile-bio">{{ site.Params.profile.bio }}</p>
+        </header>
+    </div>
+    <div class="entry-content md-content">
+        {{ $opts := dict "display" "block" }}
+        {{ .Content | $.Page.RenderString $opts }}
+    </div>
+    <footer class="entry-footer home-actions">
+        {{- range .buttons }}
+        <a class="home-button" href="{{ .url | relURL }}">{{ .name }}</a>
+        {{- end }}
+        {{ partial "social_icons.html" (dict "align" "") }}
+    </footer>
+</article>
+{{- end -}}

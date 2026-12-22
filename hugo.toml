@@ -1,0 +1,58 @@
+# 실제 주소는 배포할 때 GitHub Actions가 넣는다 (.github/workflows/deploy.yml)
+baseURL = "https://example.github.io/"
+title = "읽고 해본 것들"
+theme = "PaperMod"
+locale = "ko-KR"
+defaultContentLanguage = "ko"
+timeZone = "Asia/Seoul"
+hasCJKLanguage = true # 한글 읽는 시간 계산
+enableRobotsTXT = true
+capitalizeListTitles = false # 태그 이름의 대소문자를 바꾸지 않는다
+titleCaseStyle = "none"
+
+[pagination]
+pagerSize = 10
+
+[taxonomies]
+tag = "tags"
+
+[outputs]
+home = ["HTML", "RSS", "JSON"] # JSON은 검색에 쓴다
+
+[markup.highlight]
+noClasses = false # PaperMod의 코드 색상을 쓴다
+
+[params]
+description = "논문과 IT 뉴스를 읽고, 직접 해보고, 남긴 학습 기록"
+defaultTheme = "auto"
+DateFormat = "2006년 1월 2일"
+ShowReadingTime = true
+ShowToc = true
+ShowPostNavLinks = true
+ShowCodeCopyButtons = true
+ShowRssButtonInSectionTermList = true
+ShowAllPagesInArchive = true
+
+[params.homeInfoParams]
+Title = "읽고 해본 것들"
+Content = "논문과 IT 뉴스를 읽고, 예측하고, 코드를 바꿔 돌려본 기록입니다. 알게 된 것만큼 막힌 부분도 남깁니다."
+
+[[menus.main]]
+name = "글"
+url = "/posts/"
+weight = 10
+
+[[menus.main]]
+name = "태그"
+url = "/tags/"
+weight = 20
+
+[[menus.main]]
+name = "모아보기"
+url = "/archives/"
+weight = 30
+
+[[menus.main]]
+name = "검색"
+url = "/search/"
+weight = 40

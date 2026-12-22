@@ -1,0 +1,11 @@
+/* 한글 가독성. 테마 파일은 고치지 않고 여기서 덮어쓴다. */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard",
+        "Malgun Gothic", "Noto Sans KR", "Segoe UI", sans-serif;
+    word-break: keep-all; /* 단어 중간에서 줄을 바꾸지 않는다 */
+    overflow-wrap: anywhere; /* 긴 주소가 화면을 넘지 않게 한다 */
+}
+
+.post-content {
+    line-height: 1.8;
+}
